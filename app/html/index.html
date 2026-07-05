@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Lumen</title>
+</head>
+
+<body>
+
+    <h1>Lumen Trace Dashboard</h1>
+
+    <form action="/trace" method="post">
+
+        <label>Model</label><br>
+        <input type="text" name="model" placeholder="gpt-4"><br><br>
+
+        <label>Latency (ms)</label><br>
+        <input type="number" name="latency" placeholder="320"><br><br>
+
+        <label>Prompt</label><br>
+        <textarea name="prompt" rows="5" cols="40"
+            placeholder="Enter prompt..."></textarea><br><br>
+
+        <button type="submit">Create Trace</button>
+
+    </form>
+
+</body>
+
+</html>
